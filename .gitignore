@@ -43,3 +43,5 @@ out/
 
 ### VS Code ###
 .vscode/
+# Kotlin Gradle plugin working directory
+.kotlin/

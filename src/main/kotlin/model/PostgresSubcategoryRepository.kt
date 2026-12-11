@@ -1,5 +1,6 @@
 package sh.deut.recipeapp.model
 
+import org.jetbrains.exposed.v1.core.eq
 import sh.deut.recipeapp.db.*
 import kotlin.time.DurationUnit
 import kotlin.time.toDuration

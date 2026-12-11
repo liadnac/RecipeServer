@@ -6,7 +6,11 @@ plugins {
 }
 
 group = "sh.deut.recipeapp"
-version = "1.0.0"
+version = "1.1"
+
+kotlin {
+    jvmToolchain(25)
+}
 
 application {
     mainClass = "io.ktor.server.netty.EngineMain"
@@ -16,6 +20,9 @@ application {
 }
 
 ktor {
+    docker {
+        jreVersion.set(JavaVersion.VERSION_25)
+    }
     fatJar {
         archiveFileName.set("fat.jar")
     }

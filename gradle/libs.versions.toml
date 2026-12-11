@@ -1,11 +1,11 @@
 [versions]
-exposed-version = "0.60.0"
-h2-version = "2.3.232"
-kotlin-version = "2.1.20"
-ktor-version = "3.1.2"
-logback-version = "1.5.18"
-postgres-version = "42.7.5"
-gradle-version = "0.52.0"
+exposed-version = "1.6.1"
+h2-version = "2.5.252"
+kotlin-version = "2.5.0"
+ktor-version = "3.6.2"
+logback-version = "1.6.8"
+postgres-version = "42.7.15"
+gradle-version = "0.67.0"
 
 [libraries]
 ktor-server-core = { module = "io.ktor:ktor-server-core", version.ref = "ktor-version" }
@@ -30,5 +30,5 @@ kotlin-test-junit = { module = "org.jetbrains.kotlin:kotlin-test-junit", version
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin-version" }
 ktor = { id = "io.ktor.plugin", version.ref = "ktor-version" }
 kotlin-plugin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin-version" }
-gradle-versions-plugin = { id = "com.github.ben-manes.versions", version.ref = "gradle-version" }
+gradle-versions-plugin = { id = "io.github.ben-manes.versions", version.ref = "gradle-version" }
 
